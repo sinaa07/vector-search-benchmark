@@ -1,0 +1,15 @@
+sentence-transformers
+faiss-cpu
+psycopg2-binary
+pgvector
+numpy
+pandas
+matplotlib
+seaborn
+tabulate
+tqdm
+psutil
+nltk
+datasets
+wikipedia-api
+scikit-learn

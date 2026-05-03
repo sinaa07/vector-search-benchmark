@@ -1,0 +1,10 @@
+.venv/*
+.vscode/*
+# Large result files
+results/*.npy
+results/*.jsonl
+results/*.csv
+
+# Python cache
+__pycache__/
+*.pyc
